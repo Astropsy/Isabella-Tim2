@@ -1,0 +1,8 @@
+{
+  "name": "Isabella & T.I.M. — Animated Cartoon Intro Clip",
+  "description": "A fast paced animated cartoon intro clip for Isabella & T.I.M.: A Trilogy of Smarts and Sparks, featuring an interactive video with cartoon and comic audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
